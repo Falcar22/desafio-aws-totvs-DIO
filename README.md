@@ -1,0 +1,2 @@
+# desafio-aws-totvs-DIO
+RELATÓRIO DE IMPLEMENTAÇÃO DE SERVIÇOS AWS
